@@ -34,6 +34,8 @@ struct Scope {
         bool was_abandoned;
 
         sd_event_source *timer_event_source;
+
+        OOMPolicy oom_policy;
 };
 
 extern const UnitVTable scope_vtable;
