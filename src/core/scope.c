@@ -540,7 +540,6 @@ static void scope_notify_cgroup_oom_event(Unit *u, bool managed_oom) {
         /* This will probably need to be modified when scope units get an oom-policy */
         switch (s->state) {
 
-        case SCOPE_START_CHOWN:
         case SCOPE_RUNNING:
         case SCOPE_STOP_SIGTERM:
                 scope_enter_signal(s, SCOPE_STOP_SIGKILL, SCOPE_FAILURE_OOM_KILL);
