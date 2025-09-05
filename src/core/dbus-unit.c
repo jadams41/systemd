@@ -2470,7 +2470,7 @@ int bus_unit_set_properties(
 
                 if (r == 0)
                         return sd_bus_error_setf(error, SD_BUS_ERROR_PROPERTY_READ_ONLY,
-                                                 "Cannot set property %s, or unknown property.", name);
+                                                 "Cannot set property %s, or unknown property. ETHAN MODIFIED", name);
 
                 r = sd_bus_message_exit_container(message);
                 if (r < 0)
